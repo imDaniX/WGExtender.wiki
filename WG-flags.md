@@ -1,0 +1,5 @@
+- `item-consume`: Controls whether players can eat food or drink potions inside a region.
+- `chorus-fruit-use`: Controls whether players can use chorus fruit to teleport inside a region.
+- `oldpvp-attackspeed`: When turned on in a region, attack speed changes to feel like old Minecraft (before version 1.9).
+- `oldpvp-nobow`: When turned on, players can't use a bow from their off-hand inside the region.
+- `oldpvp-noshieldblock`: When turned on, shields won't block damage properly inside the region.
