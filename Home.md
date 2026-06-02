@@ -6,6 +6,9 @@
 
 [**PlaceholderAPI**](PlaceholderAPI): Some new PlaceholderAPI placeholders if the plugin is installed.
 
+> [!NOTE]
+> For per-group options to work, LuckPerms users might need to set `vault-group-use-displaynames` to `false`.
+
 **Region Protection**
 - Blocks liquids (lava, water, or other) from flowing across region boundaries
 - Prevents fire from spreading into a region from outside, and/or spreading within a region
