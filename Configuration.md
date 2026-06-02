@@ -1,7 +1,7 @@
 > [!NOTE]
 > For per-group options to work, LuckPerms users might need to set `vault-group-use-displaynames` to `false`.
 
-You can find [the default configuration](/resources/config.yml) in this repository in the `resources` folder.
+You can find [the default configuration](https://github.com/imDaniX/WGExtender/blob/master/resources/config.yml) in this repository in the `resources` folder.
 
 ### `claim`
 - `vertexpand`: Auto-expand claim selection from world top to bottom.
