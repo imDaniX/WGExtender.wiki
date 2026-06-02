@@ -1,6 +1,6 @@
 **WGExtender X** is a Paper plugin that extends WorldGuard's region system with additional protection, claim controls, flags, and admin tooling.
 
-[**WorldGuard Flags**](WorldGuard-Flags): Several new WorldGuard flags on top of the existing ones.
+[**New WG Flags**](New-WG-Flags): Several new WorldGuard flags on top of the existing ones.
 
 [**Commands**](Commands): Admin commands for managing regions and plugin configuration.
 
