@@ -6,7 +6,7 @@ You can find [the default configuration](https://github.com/imDaniX/WGExtender/b
 ### `claim`
 - `vertexpand`: Auto-expand claim selection from world top to bottom.
 - `blocklimits.enabled`: Enforce block limits per region.
-- `blocklimits.limits`: Max region block count per group. Do note that the limit in WorldGuard's `config.yml` should be higher than specified here. Example:
+- `blocklimits.limits`: Max region block count per group. Do note that the limit in **WorldGuard**'s `config.yml` should be higher than specified here. Example:
 ```yaml
 limits:
   default: 50000
