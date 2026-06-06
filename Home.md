@@ -1,10 +1,12 @@
 **WGExtender X** is a Paper plugin that extends WorldGuard's region system with additional protection, claim controls, flags, and admin tooling.
 
-[**New WG Flags**](New-WG-Flags): Several new WorldGuard flags on top of the existing ones.
-
 [**Commands**](Commands): Admin commands for managing regions and plugin configuration.
 
+[**New WG Flags**](New-WG-Flags): Several new WorldGuard flags on top of the existing ones.
+
 [**PlaceholderAPI**](PlaceholderAPI): Some new PlaceholderAPI placeholders if the plugin is installed.
+
+[**LuckPerms**](LuckPerms): Some new LuckPerms contexts if the plugin is installed.
 
 > [!NOTE]
 > For per-group options to work, LuckPerms users might need to set `vault-group-use-displaynames` to `false`.
