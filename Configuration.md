@@ -1,7 +1,7 @@
 > [!NOTE]
 > For per-group options to work, LuckPerms users might need to set `vault-group-use-displaynames` to `false`.
 
-You can find [the default configuration](https://github.com/imDaniX/WGExtender/blob/master/resources/config.yml) in this repository in the `resources` folder.
+You can find [the default configuration](https://github.com/imDaniX/WGExtender/blob/master/src/main/resources/config.yml) in this repository in the `resources` folder.
 
 ### `claim`
 - `vertexpand`: Auto-expand claim selection from world top to bottom.
@@ -42,8 +42,8 @@ commands:
   - 'sethome'
   - 'tpa'
 ```
-- `aliased-search`: Match commands by their aliases, e.g. `tp` also matches `teleport`
-- `prefixed-search`: Match commands that are a prefix of the input, split by spaces, e.g. `home bed` matches `home bed here`
+- `aliased-search`: Match commands by their aliases, e.g. `tp` also matches `teleport`.
+- `prefixed-search`: Match commands that are a prefix of the input, split by spaces, e.g. `home bed` matches `home bed here`.
 - `recheck-ticks`: How often to recheck commands, in ticks. Requires server restart for the changes to take effect.
 
 ### `extendedwewand`
