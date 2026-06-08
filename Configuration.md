@@ -44,7 +44,7 @@ commands:
 ```
 - `aliased-search`: Match commands by their aliases, e.g. `tp` also matches `teleport`.
 - `prefixed-search`: Match commands that are a prefix of the input, split by spaces, e.g. `home bed` matches `home bed here`.
-- `recheck-ticks`: How often to recheck commands, in ticks. Requires server restart for the changes to take effect.
+- `recheck-ticks`: How often to recheck commands list, in ticks. Requires server restart for the changes to take effect.
 
 ### `extendedwewand`
 Allows renaming of the WorldEdit wand given by the `//wand` command via `messages.yml`. This wand is deleted when dropped.
