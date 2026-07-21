@@ -1,4 +1,4 @@
-`wgextender.admin` is the only permission needed to use any of the plugin's commands
+`wgextender.admin` is the main permission for the plugin commands. For each subcommand `wgextender.admin.<subcommand>` permission is required.
 
 - `/wgex help`: Shows a list of all available commands and basic usage.
 - `/wgex reload`: Reloads the plugin settings without restarting the server.
